@@ -14,6 +14,7 @@ av_t = df.groupby("studytime")["G3"].mean()
 plt.figure(figsize=(8, 5))
 plt.bar(av_t.index, av_t.values)
 
+
 plt.title("Average Final Grade by Study Time")
 plt.xlabel("Study Time")
 plt.ylabel("Average Final Grade (G3)")
